@@ -1,0 +1,14 @@
+{
+  "name": "calculadora-eventos",
+  "version": "1.0.0",
+  "description": "Proyecto de prueba para TP7 Calidad",
+  "main": "src/calculadora.js",
+  "scripts": {
+    "test": "jest",
+    "test:bdd": "cucumber-js"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.8.0",
+    "jest": "^29.7.0"
+  }
+}
